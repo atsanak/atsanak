@@ -24,6 +24,9 @@ repo points to the one result file it treats as its source of truth.
 4. [Hybrid PQC TLS for UAV telemetry](https://github.com/atsanak/hybrid-pqc-tls-uav): runnable public transfer demo with matched client/server report validation.
 5. [PQC edge AI co-optimization](https://github.com/atsanak/pqc-edge-ai-co-optimization): released dataset with duplicate-key and finite-metric checks.
 
+6. [PQCP Zephyr trust stack](https://github.com/atsanak/pqcp-zephyr-trust-stack): the Zephyr integration of mlkem-native / mldsa-native with emulated constant-time testing and a fixed-latency mitigation, written up with its non-claims.
+7. [P2P protocol-security testbed](https://github.com/atsanak/pqc-p2p-protocol-testbed): the 13 HTTP and CoAP configurations, classical and post-quantum.
+
 The [embedded PQC engineering portfolio](https://github.com/atsanak/zephyr-embedded-pqc-benchmarking) includes the separately maintained ACVP/KAT work.
 
 ### Project index
@@ -32,6 +35,8 @@ The [embedded PQC engineering portfolio](https://github.com/atsanak/zephyr-embed
 - **kernel-bypass-pqc-benchmarking** — PQC-authenticated handshake and AES-GCM data plane over Linux, eBPF/XDP, DPDK, and userspace TCP stacks.
 - **hybrid-pqc-tls-uav** — hybrid post-quantum TLS 1.3 (ECDH+ML-KEM, ECDSA+ML-DSA) for UAV telemetry.
 - **pqc-edge-ai-co-optimization** — PQC-secured edge-to-cloud split inference.
+- **pqcp-zephyr-trust-stack** — Zephyr module around mlkem-native / mldsa-native: constant-time leakage testing in an emulated whole-system image (QEMU plugin, declassification-aware, Cortex-M3/M4 latency models), a verified fixed-latency mitigation, fault-injection campaigns and a ratcheted assurance ledger. MIT, host and QEMU only, no hardware evidence.
+- **pqc-p2p-protocol-testbed** — 13 HTTP and CoAP security configurations (classical and ML-KEM-768 + ML-DSA-65 over TLS, QUIC and DTLS) with per-exchange timing metrics.
 - **zephyr-embedded-pqc-benchmarking** — Zephyr module with ACVP/KAT validation and a cost-of-assurance benchmark.
 
 ## Contact
